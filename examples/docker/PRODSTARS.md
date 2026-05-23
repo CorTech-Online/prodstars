@@ -1,0 +1,1 @@
+../../src/templates/docker/PRODSTARS.md
